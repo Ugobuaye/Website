@@ -1,0 +1,6 @@
+{
+  "name": "Braids by Ugobuaye",
+  "description": "Luxury braid services by Ugobuaye. Book appointments, pay deposits, and manage schedules seamlessly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
